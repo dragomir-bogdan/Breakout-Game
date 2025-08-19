@@ -1,0 +1,1 @@
+This Breakout game was developed using Python’s turtle module. I started by implementing the paddle, then moved on to the ball and its bounce mechanics, and finally added the bricks and scoring system. The most challenging part was handling the bricks and fixing bugs related to the paddle and ball interactions. Overall, I did not encounter any major issues during development.
